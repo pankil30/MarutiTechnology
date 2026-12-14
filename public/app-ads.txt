@@ -1,0 +1,4 @@
+# app-ads.txt for Maruti Technology
+# Replace the line below with the one shown in your AdMob account
+# (AdMob > Apps > View all apps > app-ads.txt > "How to set up app-ads.txt").
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
